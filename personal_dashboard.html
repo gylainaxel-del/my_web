@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Axel Dashboard</title>
+<link rel="icon" href="icon.jpg" type="image/jpg">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#000;
+    color:white;
+}
+
+
+/* ================= WELCOME PAGE ================= */
+
+#welcome{
+    position:fixed;
+    width:100%;
+    height:100vh;
+    background:#000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    z-index:9999;
+}
+
+
+.typing{
+    font-size:45px;
+    color:white;
+    border-right:3px solid #8b5cf6;
+    white-space:nowrap;
+    overflow:hidden;
+}
+
+
+.subtitle{
+    margin-top:20px;
+    color:#aaa;
+    font-size:18px;
+}
+
+
+#enter{
+    margin-top:40px;
+    padding:15px 40px;
+    background:#8b5cf6;
+    border:none;
+    color:white;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:18px;
+    display:none;
+}
+
+
+#enter:hover{
+    transform:scale(1.05);
+}
+
+
+/* ================= NAVBAR ================= */
+
+
+.navbar{
+
+    position:sticky;
+    top:0;
+    background:#000;
+    border-bottom:1px solid #222;
+    padding:20px;
+
+    display:flex;
+    justify-content:center;
+    gap:25px;
+
+    z-index:100;
+
+}
+
+
+.navbar a{
+
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+
+}
+
+
+.navbar a:hover{
+
+    color:#8b5cf6;
+
+}
+
+
+
+/* ================= CONTENT ================= */
+
+
+.container{
+
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+
+}
+
+
+
+.hero{
+
+    margin-top:30px;
+    background:#111;
+    border:1px solid #222;
+    border-radius:25px;
+    padding:40px;
+    text-align:center;
+
+}
+
+
+.profile{
+
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #8b5cf6;
+
+}
+
+
+.hero h1{
+
+    margin-top:20px;
+    font-size:40px;
+
+}
+
+
+.hero p{
+
+    color:#aaa;
+
+}
+
+
+
+.section-title{
+
+    text-align:center;
+    margin:60px 0 25px;
+    font-size:30px;
+
+}
+
+
+
+.card{
+
+    background:#111;
+    border:1px solid #222;
+    padding:30px;
+    border-radius:20px;
+
+}
+
+
+
+/* Gallery */
+
+
+.gallery{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+
+}
+
+
+.gallery img{
+
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:20px;
+
+}
+
+
+
+/* Projects */
+
+
+.project{
+
+    background:#181818;
+    padding:20px;
+    margin-bottom:15px;
+    border-radius:15px;
+
+}
+
+
+.project h3{
+
+    color:#8b5cf6;
+
+}
+
+
+
+/* Socials */
+
+
+.socials{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+
+}
+
+
+.social{
+
+    background:#111;
+    border:1px solid #222;
+    padding:20px;
+    text-align:center;
+    border-radius:15px;
+    text-decoration:none;
+    color:white;
+
+}
+
+
+.social:hover{
+
+    background:#8b5cf6;
+
+}
+
+
+
+/* Footer */
+
+
+footer{
+
+    text-align:center;
+    color:#777;
+    padding:40px;
+
+}
+.social-links {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.social-links a {
+    font-size: 32px;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    transform: scale(1.2);
+    color: #00d4ff;
+}
+
+
+
+/* MOBILE */
+
+
+@media(max-width:600px){
+
+.typing{
+
+    font-size:25px;
+
+}
+
+
+.hero h1{
+
+    font-size:28px;
+
+}
+
+
+.navbar{
+
+    flex-wrap:wrap;
+
+}
+
+}
+
+
+</style>
+<link rel="stylesheet" href="./font-awesome/css/all.min.css">
+</head>
+
+
+<body>
+
+
+gg
+<!-- WELCOME PAGE -->
+
+<div id="welcome">
+
+
+<h1 class="typing"></h1>
+
+
+<p class="subtitle">
+
+Software Developer • AI Enthusiast • Video Editor • Basketball Player
+
+</p>
+
+
+<button id="enter">
+
+ENTER DASHBOARD
+
+</button>
+
+
+</div>
+
+
+
+
+<!-- WEBSITE -->
+
+
+<nav class="navbar">
+
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#gallery">Gallery</a>
+<a href="#projects">Projects</a>
+<a href="#social">Social</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+
+
+<div class="container">
+
+
+<section class="hero" id="home">
+
+
+<img src="profile.JPG" class="profile">
+
+
+<h1>
+RAFIKI NKWIRO AXEL GYLAIN
+</h1>
+
+
+<p>
+Software Developer • AI Enthusiast • Video editor • Basketball Player
+</p>
+
+
+</section>
+
+
+
+
+
+<h2 class="section-title" id="about">
+
+About Me
+
+</h2>
+
+
+<div class="card">
+
+
+<p>
+
+Welcome to my personal website.
+I am passionate about technology,
+software development, artificial intelligence,
+and basketball.
+
+This platform shows my projects,
+my journey, my skills and ways to connect with me.
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<h2 class="section-title" id="gallery">
+
+Gallery
+
+</h2>
+
+
+<div class="gallery">
+
+
+<img src="1.png">
+
+<img src="2.jpg">
+
+<img src="3.JPG">
+
+<img src="4.JPG">
+
+
+</div>
+<div class="gallery">
+
+
+<img src="5.jpg">
+
+<img src="6666.jpg">
+
+<img src="7777.jpg">
+
+<img src="8.jpg">
+
+
+</div>
+
+
+
+
+
+<h2 class="section-title" id="projects">
+
+Projects
+
+</h2>
+
+
+<div class="card">
+
+
+<div class="project">
+
+<h3>Portfolio Website</h3>
+
+<p>
+Personal website showing my skills and achievements.
+</p>
+
+</div>
+
+
+
+<div class="project">
+
+<h3>AI Projects</h3>
+
+<p>
+Learning and creating projects with Artificial Intelligence.
+</p>
+
+</div>
+
+
+
+<div class="project">
+
+<h3>Software Development</h3>
+
+<p>
+Web applications and systems development.
+</p>
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<h2 class="section-title" id="social">
+
+Social Media
+
+</h2>
+
+
+<div class="social-links">
+    <a href="https://github.com/gylainaxel-del" target="_blank">
+        <i class="fa-brands fa-github"></i>
+    </a>
+
+    <a href="https://www.facebook.com/axelgylain" target="_blank">
+        <i class="fa-brands fa-facebook"></i>
+    </a>
+    <a href="https://www.threads.com/_axel_gylain" target="_blank">
+        <i class="fa-brands fa-threads"></i>
+    </a>
+
+    <a href="https://www.instagram.com/_axel_gylain" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="https://wa.me/250795394549" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+</div>
+
+
+
+
+
+
+
+
+<h2 class="section-title" id="contact">
+
+Other Contacts
+
+</h2>
+
+
+<div class="card">
+
+
+<p>
+📧 gylainaxel@gmail.com
+</p>
+
+
+<p>
+📱 +250 795 394 549
+</p>
+
+
+<p>
+📍 Kigali,RWANDA
+</p>
+</div>
+
+
+
+<footer>
+
+© 2026 RAFIKI NKWIRO AXEL GYLAIN
+
+</footer>
+
+
+
+</div>
+
+
+
+
+
+<script>
+
+
+let name = "RAFIKI NKWIRO AXEL GYLAIN";
+
+let i = 0;
+
+let typing = document.querySelector(".typing");
+
+let enter = document.querySelector("#enter");
+
+
+function writeName(){
+
+if(i < name.length){
+
+typing.innerHTML += name.charAt(i);
+
+i++;
+
+setTimeout(writeName,120);
+
+}
+
+else{
+
+enter.style.display="block";
+
+}
+
+}
+
+
+writeName();
+
+
+
+enter.onclick=function(){
+
+document.getElementById("welcome").style.display="none";
+
+}
+
+
+
+</script>
+
+
+
+</body>
+</html>

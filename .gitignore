@@ -1,0 +1,9 @@
+*.HEIC
+*.zip
+*.mp4
+node_modules/
+.env
+font-awesome/
+*.HEIC
+*.mp4
+*.zip
